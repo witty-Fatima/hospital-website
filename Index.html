@@ -1,0 +1,125 @@
+<!--1. Website name: CarePlus Hospital (or any name you like)
+2. Single page website (or if u want then u can make separate pages for separate features as well but make them connected with each other)
+
+*Sections to include:*
+1. Header with hospital name + nav bar (Home, About, Services, Contact) DONE want to make links show line when hover
+2. Hero section with heading + short description + button DONE
+3. About section (2–3 lines about hospital) DONE
+4. Services section (at least 3–4 services) DONE
+5. Doctors section (2 doctors with name + specialization)
+6. Contact section (address, phone, email)
+7. Footer (and last me add "Made with ❤️ By Mahvash Fatima")
+8. Add relevant images and text colors & style-->
+<!DOCTYPE html<!--tells browser that we are using html-->
+<html lang="en"><!--language in english-->
+<!--here html is a tag and language is an attribute-->
+   
+<head><!--head tag ke andar wo cheezen rehti hain jo code ko chahiye but hame display nhi karna hai page pe-->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--this line nesures ki dimensions change hone pe bhi hamari website sahi dikhe(for eg laptop and phone dono pe website ka aspect ratio same ho)-->
+    <title>Document</title><!--title of page-->
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <script src="js/script.js"></script>
+</head>
+<header>
+    
+    <div class="navbar">
+     <div id="name"></div>
+     <!-- <div class="nav_group"> -->
+    
+        <a href="#about" class="nav_group">About</a>
+        <a href="#serv" class="nav_group">Services</a>
+         <a href="#doctor" class="nav_group">Doctors</a>
+        <a href="#contact" class="nav_group">Contact</a>
+       
+     <!-- </div> -->
+</header> 
+    </div>
+        <div id="bg-1"></div>
+<hero>
+        <h2>At your service since 1989</h2>
+        <div class="holder"><button>Book your appointment</button></div>
+        
+</hero>
+<section id="about" >
+    
+         <div class="bg-2">
+            <div class="des">
+                <div class="heading">About</div>
+                <div class="content">At CarePlus, your health is our priority. We provide trusted medical care with a human touch, combining advanced technology with a warm and compassionate environment. Our team of skilled doctors, nurses, and healthcare professionals is dedicated to delivering personalized treatment tailored to each patient’s needs.</div>
+            </div>
+             <div class="img"></div>
+        </div>
+   
+       
+    </section>
+<section id="serv">
+
+        <h1>Our services</h1>
+  
+   
+<div class="service">
+        <div class="ser">
+            <div class="holder2"><div class="logo1"></div>
+            <h2>Emergency</h2></div>
+            
+            <div>our 24x7 Emergency Care unit is equipped to handle all medical emergencies with speed, precision, and compassion. Whether it's accidents, cardiac arrests, strokes, trauma.</div>
+        </div>
+        
+        <div class="ser">
+            <h2>🩺 Advanced Diagnostics</h2>
+            <div>We offer state-of-the-art diagnostic services to ensure accurate and timely detection of health conditions. Equipped with modern technology and experienced specialists, our lab and imaging services help in early diagnosis and effective treatment planning</div>
+        </div>
+
+        <div class="ser">
+            <h2>Specialized Medical Services</h2>
+            <div>CarePlus provides a wide range of specialized treatments across various departments, including cardiology, orthopedics, and general medicine. Our dedicated team of doctors delivers personalized care tailored to each patient’s unique needs for better outcomes and faster recovery.</div>
+        </div>
+    </div>
+   
+</section>
+<section id="doctor">
+    
+        <h1>Our doctors</h1>
+    </div>
+   
+        <div class="doctor">
+        <div class="doc">
+            <div id="img3"></div>
+            <h2>Dr. Vishvakumar Nandan</h2>
+            <h3>Cardiologist</h3>
+            <h3>Experience: 15yrs</h3>
+            <div>Dr. Vishvakumar Nandan is a highly experienced cardiologist with over 12 years of expertise in diagnosing and treating heart-related conditions. He specializes in preventive cardiology, heart disease management, and advanced cardiac procedures. Known for his patient-centered approach, he ensures personalized care and long-term heart health for every patient.</div>
+        </div>
+        <div class="doc">
+            <div id="img4"></div>
+            <h2>Dr. Safeena Khatoon</h2>
+            <h3>Oncologist (Cancer Specialist)</h3>
+            <h3>Experience: 10yrs</h3>
+            <div>Dr. Safeena Khatoon is a highly experienced oncologist dedicated to the diagnosis and treatment of various types of cancer. With over 10 years of expertise, he specializes in chemotherapy, targeted therapy, and personalized cancer care plans. Known for his compassionate approach, he supports patients through every stage of treatment, focusing on both medical excellence and emotional well-being.</div>
+        </div>
+    </div>
+   
+    
+</section>
+<section id="contact">
+<div class="contact">
+    <h2>Contacts</h2>
+    <div id="img5">
+        <i class="fa-solid fa-phone"></i>
+        <div>201300322</div>
+    </div>
+    <div id="img5">
+        <i class="fa-solid fa-phone"></i>
+        <div>+91 64342 89003</div>
+    </div>
+    
+    <div id="img5">
+        <i class="fa-solid fa-at"></i>
+    <div>careplus@mail.ac.in</div>
+    </div>
+   <div id="end">Made with ❤️ By Mahvash Fatima </div>
+</div>
+</section>
+</html>

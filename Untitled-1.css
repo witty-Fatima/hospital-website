@@ -1,0 +1,211 @@
+
+
+
+/* .navbar{
+    display: flex;
+   align-items: center;
+   background-color: cadetblue;
+   /* width: 200px; 
+}
+.nav_group{
+    display: flex;
+   background-color: bisque;
+   gap:90px;
+   /* align-items: flex-end; 
+}
+#name{
+    /* background-color: aquamarine; */
+    /* margin-right:60px;
+    margin-left: 0px; 
+}*/
+*{
+    margin:0px;
+  border: border-box;
+  background-color:white;
+}
+.navbar{
+    display: flex;
+     background-color: rgba(127, 255, 212,0.3);
+    align-items: center;
+   }
+/* .nav_group{
+    display: flex;
+    background-color: aquamarine;
+    justify-content: center;
+} */
+#name{
+    /* margin-right: 0px;
+    margin-right: 700px; */
+    background-image: url("logo.png");
+    background-size: cover;
+    width:150px;
+    height: 40px;
+    margin-right: 550px;
+}
+.nav_group{
+    margin-right: 90px;
+   color:black;
+   text-decoration: none;    
+}
+#bg-1{
+background-image: url("hero-bg2.jpg.png");
+background-size: cover;
+height: 350px;
+width:100vw;
+}
+.bg-2{
+    display: flex;
+background-color:rgba(127, 255, 212,0.1);
+height: 600px;
+justify-content: space-evenly;
+}
+.des{
+    margin-top: 100px;
+    height: 400px;
+    width: 50vw;
+    border-radius: 20px;
+} 
+.heading{
+    font-size:25px;
+    font-weight:500;
+    font-family: arial;
+    height: 30px;
+    text-align: center;
+    /* background-color: white; */
+}
+.content{
+   line-height: 2;
+   text-align: center;
+   font-size: 18px;
+   /* background-color: white; */
+}
+hero{
+    text-align: center;
+}
+.holder{
+    align-items: center;
+}
+button{
+    background-color: white;
+}
+.img{
+    background-image: url("ChatGPT\ Image\ Apr\ 18\,\ 2026\,\ 04_12_03\ PM.png");
+    background-size:cover;
+    height:600px;
+    width:40vw;
+}
+h1{
+    text-align: center;
+}
+.service{
+    height: 300px;
+    display: flex;
+    background-color: rgba(127, 255, 212,0.1);
+    gap:30px;
+    align-items: center;
+}
+.ser{
+    height: 150px;
+    border-radius: 20px;
+    
+}
+.logo1{
+    background-image: url("emeency.png");
+    background-size: cover;
+    height: 50px;
+    width: 50px;
+}
+.holder2{
+    display: flex;
+}
+h2{
+    margin-top: 5px;
+}
+.doctor{
+    display: flex;
+    background-color: rgba(127, 255, 212,0.1) ;
+    justify-content: space-evenly;
+}
+.doc{
+     border-radius: 20px;
+     width:40vw;
+}
+#img3{
+    background-image: url("doc1.png");
+    background-size: auto;
+    height: 250px;
+    width:35vw;
+    border-radius: 20px
+}
+#img4{
+     background-image: url("doc2option3.jpg");
+    background-size: cover;
+    height: 250px;
+    width:40vw;
+    border-radius: 20px;
+}
+.contact{
+    background-color: #021136;
+    height:300px;
+}
+.contact div{
+    background-color: #021136;
+    color: white;
+}
+.contact h2{
+    background-color: #021136;
+    text-align: left;
+    color: white;
+}
+#img5 i{
+    height:4px;
+    width:4px;
+    margin-left: 10px;
+    margin-top: 30px;
+}
+#img5{
+    display: flex;
+}
+#img5 div{
+    /* margin-top:100px; */
+    margin-left: 30px;
+    font-size: large;
+    margin-top: 30px;
+}
+#end{
+    text-align: center;
+    color: white;
+    position: relative;
+    top:70px;
+}
+body {
+    height: 2000px;
+    font-family: Arial;
+}
+
+/* everything in one class */
+.reveal {
+    width: 80%;
+    margin: 100px auto;
+    padding: 50px;
+    background-color: lightblue;
+    text-align: center;
+    font-size: 24px;
+    border-radius: 10px;
+
+    opacity: 0;
+    transform: translateY(60px);
+    transition: all 0.6s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* delay for one-by-one effect */
+.reveal:nth-of-type(2) { transition-delay: 0.1s; }
+.reveal:nth-of-type(3) { transition-delay: 0.3s; }
+.reveal:nth-of-type(4) { transition-delay: 0.5s; }
+.reveal:nth-of-type(5) { transition-delay: 0.7s; }
+.reveal:nth-of-type(6) { transition-delay: 0.9s; }
